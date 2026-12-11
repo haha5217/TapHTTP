@@ -1,0 +1,16 @@
+{
+  "float": [
+    {
+      "name": "card_radius",
+      "value": "20vp"
+    },
+    {
+      "name": "tile_radius",
+      "value": "16vp"
+    },
+    {
+      "name": "page_padding",
+      "value": "16vp"
+    }
+  ]
+}

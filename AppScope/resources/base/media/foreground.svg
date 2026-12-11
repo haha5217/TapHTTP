@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <!-- Subtle concentric tap ripple representing one-tap trigger -->
+  <circle cx="48" cy="58" r="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
+  <circle cx="48" cy="58" r="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="2.5"/>
+  <!-- Crisp minimalist HTTP send/launch arrow -->
+  <path d="M32 54.5 L74 35.5 C75.8 34.7 77.6 36.5 76.8 38.3 L57.8 80.3 C57.0 82.1 54.4 82.0 53.7 80.1 L48.2 64.1 L32.2 58.6 C30.3 57.9 30.2 55.3 32 54.5 Z" fill="#FFFFFF"/>
+  <path d="M48.2 64.1 L74.2 38.1" stroke="#2558D4" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

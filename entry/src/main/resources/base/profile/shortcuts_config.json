@@ -1,0 +1,49 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "shortcut_new",
+      "label": "$string:shortcut_new_label",
+      "icon": "$media:layered_image",
+      "wants": [
+        {
+          "bundleName": "com.harmony.httpshortcuts",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "quickAction": "new_shortcut"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "shortcut_import_curl",
+      "label": "$string:shortcut_curl_label",
+      "icon": "$media:layered_image",
+      "wants": [
+        {
+          "bundleName": "com.harmony.httpshortcuts",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "quickAction": "import_curl"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "shortcut_history",
+      "label": "$string:shortcut_history_label",
+      "icon": "$media:layered_image",
+      "wants": [
+        {
+          "bundleName": "com.harmony.httpshortcuts",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "quickAction": "open_history"
+          }
+        }
+      ]
+    }
+  ]
+}

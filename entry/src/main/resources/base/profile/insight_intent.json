@@ -1,0 +1,17 @@
+{
+  "insightIntents": [
+    {
+      "intentName": "TriggerHttpShortcut",
+      "domain": "UtilityDomain",
+      "intentVersion": "1.0.1",
+      "srcEntry": "./ets/intent/ShortcutIntentExecutor.ets",
+      "uiAbility": {
+        "ability": "EntryAbility",
+        "executeMode": [
+          "background",
+          "foreground"
+        ]
+      }
+    }
+  ]
+}

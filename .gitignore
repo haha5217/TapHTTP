@@ -1,0 +1,15 @@
+# HarmonyOS / DevEco Studio build & cache directories
+.hvigor/
+.idea/
+.cxx/
+oh_modules/
+node_modules/
+build/
+entry/build/
+entry/oh_modules/
+entry/.preview/
+local.properties
+*.log
+*.hprof
+.DS_Store
+Thumbs.db

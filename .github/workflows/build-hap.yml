@@ -1,0 +1,55 @@
+name: Build HarmonyOS HAP
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-hap:
+    name: Build Unsigned HAP
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Linux dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgl1-mesa-dev
+
+      - name: Setup HarmonyOS Command Line Tools
+        uses: ErBWs/setup-ohos@v2
+        with:
+          cache: true
+
+      - name: Install dependencies via ohpm
+        run: ohpm install --all
+
+      - name: Build unsigned HAP
+        run: |
+          hvigorw --version --accept-license
+          hvigorw assembleHap --mode module -p module=entry@default -p product=default --no-parallel --no-daemon
+
+      - name: Prepare HAP artifact
+        run: |
+          mkdir -p release_out
+          cp entry/build/default/outputs/default/*unsigned.hap release_out/TapHTTP-Harmony-unsigned.hap
+
+      - name: Upload HAP Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TapHTTP-Harmony-unsigned-hap
+          path: release_out/TapHTTP-Harmony-unsigned.hap
+
+      - name: Publish GitHub Release on Tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release_out/TapHTTP-Harmony-unsigned.hap
+          generate_release_notes: true

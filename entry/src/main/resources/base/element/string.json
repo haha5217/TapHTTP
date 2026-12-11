@@ -1,0 +1,60 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "原生鸿蒙 HTTP 快捷方式应用主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "轻触（TapHTTP）主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "轻触"
+    },
+    {
+      "name": "form_ability_label",
+      "value": "轻触卡片"
+    },
+    {
+      "name": "form_ability_desc",
+      "value": "桌面一键触发 HTTP 请求卡片"
+    },
+    {
+      "name": "widget_1x2_name",
+      "value": "轻触按钮"
+    },
+    {
+      "name": "widget_1x2_desc",
+      "value": "1×2 迷你卡片，一键静默发送单个 HTTP 请求"
+    },
+    {
+      "name": "widget_2x2_name",
+      "value": "HTTP 快捷面板"
+    },
+    {
+      "name": "widget_2x2_desc",
+      "value": "2×2 卡片，展示快捷方式与最近执行状态"
+    },
+    {
+      "name": "widget_2x4_name",
+      "value": "多键快捷控制条"
+    },
+    {
+      "name": "widget_2x4_desc",
+      "value": "2×4 卡片，桌面一键控制多个 Webhook / 智能家居接口"
+    },
+    {
+      "name": "shortcut_new_label",
+      "value": "新建快捷方式"
+    },
+    {
+      "name": "shortcut_curl_label",
+      "value": "从 cURL 导入"
+    },
+    {
+      "name": "shortcut_history_label",
+      "value": "执行历史"
+    }
+  ]
+}

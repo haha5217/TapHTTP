@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.1",
+  "description": "原生鸿蒙版 HTTP 快捷方式（参考 Waboodoo/HTTP-Shortcuts）",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}
